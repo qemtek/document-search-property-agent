@@ -1,0 +1,25 @@
+[
+  {
+    "title": "6264 Cedarhurst Dr, Lake, MI 48632 | Trulia",
+    "url": "https://www.trulia.com/p/mi/lake/example",
+    "description": "Affordable 2 bedroom cottage with private deck.",
+    "state_code": "MI",
+    "city": "Lake",
+    "zip_code": "48632",
+    "street_address": "6264 Cedarhurst Dr",
+    "longitude": -84.97,
+    "latitude": 43.93,
+    "price": 125000,
+    "currency_code": "USD",
+    "bedrooms": "2 Beds",
+    "bathrooms": "1 Bath",
+    "floorSpace": "950 sqft",
+    "images": "https://example.com/trulia.jpg",
+    "breadcrumbs": "Sold | MI | Lake | 48632",
+    "features": "Parking: Garage | Outdoor: Porch",
+    "status": "Recently Sold",
+    "_id": "61e78cbb-14c2-5a0d-ab6a-de1eb4bb99ee",
+    "crawled_at": "09/02/2021, 15:02:20",
+    "last_updated_at": "09/02/2021, 15:02:20"
+  }
+]
